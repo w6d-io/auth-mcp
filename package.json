@@ -35,10 +35,10 @@
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
-    "@typescript-eslint/eslint-plugin": "^7.18.0",
-    "@typescript-eslint/parser": "^7.18.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "@vitest/coverage-v8": "^4.1.11",
-    "eslint": "^8.57.1",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^9.1.2",
     "pino-pretty": "^10.3.1",
     "prettier": "^3.9.9",
